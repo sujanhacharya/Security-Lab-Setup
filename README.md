@@ -4,3 +4,9 @@
 
 ## Instrction:" `To run  the system test: node system_test.js`"
 
+# Git Repo Link : ` https://github.com/sujanhacharya/Security-Lab-Setup.git `
+
+
+# To Run  system_test.js
+
+## Cmd ` node.system.js`
